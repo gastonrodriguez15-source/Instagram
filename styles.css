@@ -1,0 +1,37 @@
+body {
+    background: rgb(196, 185, 185);
+}
+
+.header {
+    padding: 10px;
+    background: white;
+    margin: 5px;
+}
+
+.box-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    width: 80%;
+    height: auto;
+    padding: 20px;
+    margin: 20px;
+    background: white;
+}
+
+.photo-title {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.photo-date {
+    color: grey;
+}
+
+.image {
+    max-width: 300px;
+    padding: 10px;
+    object-fit: contain;
+}
