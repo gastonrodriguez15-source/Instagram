@@ -2,6 +2,11 @@ body {
     background: rgb(196, 185, 185);
 }
 
+.feed {
+    display: grid; 
+    place-items: center;
+}
+
 .header {
     padding: 10px;
     background: white;
@@ -14,7 +19,7 @@ body {
 }
 
 .box {
-    width: 80%;
+    max-width: 500px;
     height: auto;
     padding: 20px;
     margin: 20px;
@@ -31,7 +36,6 @@ body {
 }
 
 .image {
-    max-width: 300px;
-    padding: 10px;
+    max-width: 500px;
     object-fit: contain;
 }
